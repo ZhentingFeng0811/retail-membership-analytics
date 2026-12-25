@@ -1,0 +1,4 @@
+promo_band,households,household_share_pct,total_sales,sales_share_pct,avg_household_sales,avg_basket_value,avg_promo_share_pct,avg_discount_depth_pct,avg_coupon_linked_share_pct,avg_recency_days
+High (60%+),476,19.0,1663505.38,20.6,3494.76,30.21,66.8,20.9,2.74,28.4
+Balanced (40-60%),1546,61.8,5098809.08,63.3,3298.07,31.8,50.2,15.6,1.11,22.2
+Low (<40%),478,19.1,1295148.62,16.1,2709.52,32.45,33.3,10.5,0.43,33.6

@@ -1,0 +1,206 @@
+segment,department,sales,buying_households,segment_sales_share_pct,sales_rank_in_segment
+Loyal Mainstay,GROCERY,1156369.23,645,51.7,1
+Loyal Mainstay,DRUG GM,291362.86,645,13.03,2
+Loyal Mainstay,PRODUCE,158956.6,644,7.11,3
+Loyal Mainstay,MEAT,154486.42,632,6.91,4
+Loyal Mainstay,KIOSK-GAS,127175.77,388,5.69,5
+Loyal Mainstay,MEAT-PCKGD,116039.32,636,5.19,6
+Loyal Mainstay,DELI,73993.42,610,3.31,7
+Loyal Mainstay,NUTRITION,35082.36,495,1.57,8
+Loyal Mainstay,PASTRY,34682.29,621,1.55,9
+Loyal Mainstay,MISC SALES TRAN,22168.43,401,0.99,10
+Loyal Mainstay,SEAFOOD-PCKGD,17041.49,479,0.76,11
+Loyal Mainstay,FLORAL,9837.47,325,0.44,12
+Loyal Mainstay,COSMETICS,8980.78,379,0.4,13
+Loyal Mainstay,SEAFOOD,8650.72,240,0.39,14
+Loyal Mainstay,SALAD BAR,8296.51,326,0.37,15
+Loyal Mainstay,SPIRITS,6807.04,174,0.3,16
+Loyal Mainstay,MISC. TRANS.,2920.02,280,0.13,17
+Loyal Mainstay,GARDEN CENTER,1372.6,83,0.06,18
+Loyal Mainstay,TRAVEL & LEISUR,801.34,149,0.04,19
+Loyal Mainstay,CHEF SHOPPE,613.66,115,0.03,20
+Loyal Mainstay,RESTAURANT,485.03,40,0.02,21
+Loyal Mainstay,COUP/STR & MFG,293.14,127,0.01,22
+Loyal Mainstay,FROZEN GROCERY,251.87,62,0.01,23
+Loyal Mainstay,AUTOMOTIVE,46.91,12,0.0,24
+Loyal Mainstay,RX,45.86,4,0.0,25
+Loyal Mainstay,CNTRL/STORE SUP,28.0,7,0.0,26
+Loyal Mainstay,GM MERCH EXP,22.54,7,0.0,27
+Loyal Mainstay,DAIRY DELI,14.62,13,0.0,28
+Loyal Mainstay,POSTAL CENTER,12.33,3,0.0,29
+Loyal Mainstay,PHARMACY SUPPLY,10.95,3,0.0,30
+Loyal Mainstay,PHOTO,7.98,4,0.0,31
+Loyal Mainstay,DELI/SNACK BAR,7.94,2,0.0,32
+Loyal Mainstay,HBC,7.4,3,0.0,33
+Loyal Mainstay,TOYS,7.36,2,0.0,34
+Loyal Mainstay,VIDEO RENTAL,5.0,1,0.0,35
+Loyal Mainstay,MEAT-WHSE,4.0,2,0.0,36
+Loyal Mainstay,ELECT &PLUMBING,1.0,1,0.0,37
+Loyal Mainstay, ,0.0,427,0.0,38
+Champions,GROCERY,1804768.57,509,49.32,1
+Champions,DRUG GM,494146.75,509,13.5,2
+Champions,KIOSK-GAS,313599.03,394,8.57,3
+Champions,PRODUCE,245869.89,509,6.72,4
+Champions,MEAT,230542.16,504,6.3,5
+Champions,MEAT-PCKGD,171276.31,506,4.68,6
+Champions,DELI,117321.16,506,3.21,7
+Champions,MISC SALES TRAN,76987.24,443,2.1,8
+Champions,PASTRY,50596.25,502,1.38,9
+Champions,NUTRITION,39659.85,443,1.08,10
+Champions,SEAFOOD-PCKGD,27494.64,433,0.75,11
+Champions,FLORAL,19518.19,377,0.53,12
+Champions,COSMETICS,15261.38,403,0.42,13
+Champions,SALAD BAR,14060.13,350,0.38,14
+Champions,SEAFOOD,13535.09,256,0.37,15
+Champions,SPIRITS,10247.11,194,0.28,16
+Champions,MISC. TRANS.,5227.44,325,0.14,17
+Champions,GARDEN CENTER,4974.57,143,0.14,18
+Champions,RESTAURANT,1182.54,70,0.03,19
+Champions,CHEF SHOPPE,1124.09,145,0.03,20
+Champions,TRAVEL & LEISUR,1056.65,169,0.03,21
+Champions,COUP/STR & MFG,498.89,166,0.01,22
+Champions,FROZEN GROCERY,219.68,55,0.01,23
+Champions,AUTOMOTIVE,188.77,27,0.01,24
+Champions,RX,63.65,5,0.0,25
+Champions,GM MERCH EXP,46.27,12,0.0,26
+Champions,VIDEO,34.77,3,0.0,27
+Champions,DAIRY DELI,27.25,20,0.0,28
+Champions,DELI/SNACK BAR,22.19,5,0.0,29
+Champions,CNTRL/STORE SUP,16.95,9,0.0,30
+Champions,PHOTO,15.59,6,0.0,31
+Champions,POSTAL CENTER,9.77,7,0.0,32
+Champions,PROD-WHS SALES,7.52,2,0.0,33
+Champions,PHARMACY SUPPLY,5.97,1,0.0,34
+Champions,HOUSEWARES,2.99,1,0.0,35
+Champions,GRO BAKERY,2.18,1,0.0,36
+Champions,MEAT-WHSE,2.0,2,0.0,37
+Champions,TOYS,1.49,1,0.0,38
+Champions,CHARITABLE CONT,1.0,1,0.0,39
+Champions, ,0.0,447,0.0,40
+Mid-Value Developing,GROCERY,327703.89,348,53.62,1
+Mid-Value Developing,DRUG GM,76608.24,348,12.54,2
+Mid-Value Developing,MEAT,48921.41,334,8.01,3
+Mid-Value Developing,PRODUCE,40670.33,342,6.66,4
+Mid-Value Developing,MEAT-PCKGD,38980.67,338,6.38,5
+Mid-Value Developing,KIOSK-GAS,20300.39,167,3.32,6
+Mid-Value Developing,DELI,19747.28,308,3.23,7
+Mid-Value Developing,PASTRY,10790.72,320,1.77,8
+Mid-Value Developing,SEAFOOD-PCKGD,5758.36,234,0.94,9
+Mid-Value Developing,NUTRITION,5060.8,219,0.83,10
+Mid-Value Developing,MISC SALES TRAN,4483.55,177,0.73,11
+Mid-Value Developing,SALAD BAR,2439.14,134,0.4,12
+Mid-Value Developing,COSMETICS,2369.42,166,0.39,13
+Mid-Value Developing,FLORAL,2332.01,135,0.38,14
+Mid-Value Developing,SPIRITS,1646.43,68,0.27,15
+Mid-Value Developing,SEAFOOD,1599.79,96,0.26,16
+Mid-Value Developing,MISC. TRANS.,655.59,101,0.11,17
+Mid-Value Developing,GARDEN CENTER,320.79,21,0.05,18
+Mid-Value Developing,TRAVEL & LEISUR,199.68,48,0.03,19
+Mid-Value Developing,CHEF SHOPPE,151.7,31,0.02,20
+Mid-Value Developing,COUP/STR & MFG,114.15,47,0.02,21
+Mid-Value Developing,RESTAURANT,92.49,9,0.02,22
+Mid-Value Developing,AUTOMOTIVE,59.71,7,0.01,23
+Mid-Value Developing,FROZEN GROCERY,53.57,17,0.01,24
+Mid-Value Developing,RX,17.16,3,0.0,25
+Mid-Value Developing,PORK,7.74,1,0.0,26
+Mid-Value Developing,CHARITABLE CONT,6.74,1,0.0,27
+Mid-Value Developing,DAIRY DELI,6.3,4,0.0,28
+Mid-Value Developing,DELI/SNACK BAR,5.11,2,0.0,29
+Mid-Value Developing,PHOTO,2.49,1,0.0,30
+Mid-Value Developing,GM MERCH EXP,1.88,1,0.0,31
+Mid-Value Developing,POSTAL CENTER,0.33,1,0.0,32
+Mid-Value Developing, ,0.0,167,0.0,33
+Recent Low-Frequency,GROCERY,115895.66,183,53.44,1
+Recent Low-Frequency,DRUG GM,27820.79,181,12.83,2
+Recent Low-Frequency,PRODUCE,16614.85,177,7.66,3
+Recent Low-Frequency,MEAT,14877.79,167,6.86,4
+Recent Low-Frequency,MEAT-PCKGD,12235.61,171,5.64,5
+Recent Low-Frequency,DELI,7600.91,161,3.5,6
+Recent Low-Frequency,KIOSK-GAS,5959.31,74,2.75,7
+Recent Low-Frequency,PASTRY,3776.67,158,1.74,8
+Recent Low-Frequency,NUTRITION,2694.9,115,1.24,9
+Recent Low-Frequency,MISC SALES TRAN,2662.6,59,1.23,10
+Recent Low-Frequency,SEAFOOD-PCKGD,1561.3,98,0.72,11
+Recent Low-Frequency,FLORAL,1296.66,60,0.6,12
+Recent Low-Frequency,SEAFOOD,1088.42,50,0.5,13
+Recent Low-Frequency,SALAD BAR,1020.42,59,0.47,14
+Recent Low-Frequency,COSMETICS,791.02,61,0.36,15
+Recent Low-Frequency,SPIRITS,367.73,21,0.17,16
+Recent Low-Frequency,GARDEN CENTER,184.25,10,0.08,17
+Recent Low-Frequency,MISC. TRANS.,151.79,40,0.07,18
+Recent Low-Frequency,TRAVEL & LEISUR,60.58,18,0.03,19
+Recent Low-Frequency,CHEF SHOPPE,52.64,16,0.02,20
+Recent Low-Frequency,AUTOMOTIVE,33.66,1,0.02,21
+Recent Low-Frequency,RESTAURANT,28.1,6,0.01,22
+Recent Low-Frequency,FROZEN GROCERY,24.05,6,0.01,23
+Recent Low-Frequency,COUP/STR & MFG,22.61,16,0.01,24
+Recent Low-Frequency,RX,20.89,1,0.01,25
+Recent Low-Frequency,GM MERCH EXP,8.48,3,0.0,26
+Recent Low-Frequency,DAIRY DELI,5.8,3,0.0,27
+Recent Low-Frequency,PHOTO,4.98,1,0.0,28
+Recent Low-Frequency,TOYS,0.99,1,0.0,29
+Recent Low-Frequency, ,0.0,57,0.0,30
+Hibernating Low-Value,GROCERY,223125.98,623,51.61,1
+Hibernating Low-Value,DRUG GM,56398.14,616,13.05,2
+Hibernating Low-Value,MEAT,32064.97,524,7.42,3
+Hibernating Low-Value,PRODUCE,30590.47,592,7.08,4
+Hibernating Low-Value,MEAT-PCKGD,25531.44,549,5.91,5
+Hibernating Low-Value,KIOSK-GAS,17721.0,205,4.1,6
+Hibernating Low-Value,DELI,14008.04,472,3.24,7
+Hibernating Low-Value,PASTRY,9135.16,490,2.11,8
+Hibernating Low-Value,NUTRITION,4739.52,290,1.1,9
+Hibernating Low-Value,SEAFOOD-PCKGD,4195.56,252,0.97,10
+Hibernating Low-Value,MISC SALES TRAN,3750.76,169,0.87,11
+Hibernating Low-Value,FLORAL,2674.15,166,0.62,12
+Hibernating Low-Value,SALAD BAR,2157.8,172,0.5,13
+Hibernating Low-Value,COSMETICS,1871.37,144,0.43,14
+Hibernating Low-Value,SEAFOOD,1477.62,106,0.34,15
+Hibernating Low-Value,SPIRITS,1396.29,59,0.32,16
+Hibernating Low-Value,MISC. TRANS.,738.5,78,0.17,17
+Hibernating Low-Value,GARDEN CENTER,232.42,21,0.05,18
+Hibernating Low-Value,TRAVEL & LEISUR,167.4,43,0.04,19
+Hibernating Low-Value,CHEF SHOPPE,129.2,34,0.03,20
+Hibernating Low-Value,AUTOMOTIVE,67.95,8,0.02,21
+Hibernating Low-Value,RESTAURANT,44.25,8,0.01,22
+Hibernating Low-Value,COUP/STR & MFG,26.14,34,0.01,23
+Hibernating Low-Value,FROZEN GROCERY,23.21,9,0.01,24
+Hibernating Low-Value,VIDEO RENTAL,16.46,2,0.0,25
+Hibernating Low-Value,RX,12.0,1,0.0,26
+Hibernating Low-Value,GM MERCH EXP,9.69,5,0.0,27
+Hibernating Low-Value,PHOTO,6.49,3,0.0,28
+Hibernating Low-Value,DAIRY DELI,2.88,2,0.0,29
+Hibernating Low-Value, ,0.0,171,0.0,30
+High-Value At Risk,GROCERY,465950.81,192,51.73,1
+High-Value At Risk,DRUG GM,109021.25,192,12.1,2
+High-Value At Risk,MEAT,67894.06,190,7.54,3
+High-Value At Risk,PRODUCE,64749.97,192,7.19,4
+High-Value At Risk,KIOSK-GAS,59466.78,143,6.6,5
+High-Value At Risk,MEAT-PCKGD,48373.42,192,5.37,6
+High-Value At Risk,DELI,28195.7,191,3.13,7
+High-Value At Risk,PASTRY,12758.77,190,1.42,8
+High-Value At Risk,NUTRITION,10431.61,157,1.16,9
+High-Value At Risk,MISC SALES TRAN,9907.46,144,1.1,10
+High-Value At Risk,SEAFOOD-PCKGD,7042.27,158,0.78,11
+High-Value At Risk,FLORAL,3994.86,123,0.44,12
+High-Value At Risk,SEAFOOD,3145.28,88,0.35,13
+High-Value At Risk,COSMETICS,3086.4,133,0.34,14
+High-Value At Risk,SALAD BAR,2979.3,116,0.33,15
+High-Value At Risk,SPIRITS,1206.28,47,0.13,16
+High-Value At Risk,MISC. TRANS.,985.35,111,0.11,17
+High-Value At Risk,GARDEN CENTER,583.19,30,0.06,18
+High-Value At Risk,TRAVEL & LEISUR,264.73,56,0.03,19
+High-Value At Risk,CHEF SHOPPE,219.51,41,0.02,20
+High-Value At Risk,RESTAURANT,154.35,16,0.02,21
+High-Value At Risk,FROZEN GROCERY,80.88,24,0.01,22
+High-Value At Risk,COUP/STR & MFG,72.79,52,0.01,23
+High-Value At Risk,AUTOMOTIVE,55.66,6,0.01,24
+High-Value At Risk,DAIRY DELI,16.38,8,0.0,25
+High-Value At Risk,GM MERCH EXP,12.24,5,0.0,26
+High-Value At Risk,PORK,7.96,1,0.0,27
+High-Value At Risk,CNTRL/STORE SUP,4.1,4,0.0,28
+High-Value At Risk,PHOTO,3.87,2,0.0,29
+High-Value At Risk,HBC,2.02,1,0.0,30
+High-Value At Risk,POSTAL CENTER,1.58,1,0.0,31
+High-Value At Risk,MEAT-WHSE,1.0,1,0.0,32
+High-Value At Risk,DELI/SNACK BAR,0.84,1,0.0,33
+High-Value At Risk, ,0.0,154,0.0,34

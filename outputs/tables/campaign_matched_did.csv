@@ -1,0 +1,6 @@
+campaign,description,start_day,end_day,campaign_days,targeted_households,redeemed_households,clean_targets,clean_controls,eligible_targets,eligible_controls,matched_pairs,unique_controls_used,avg_match_distance,raw_clean_target_pre_sales_42d,raw_clean_control_pre_sales_42d,matched_target_pre_daily,matched_control_pre_daily,matched_target_during_daily,matched_control_during_daily,target_change_daily,control_change_daily,did_daily,incremental_spend_per_matched_target,did_pct_of_matched_pre_daily_spend
+26,TypeA,224,264,41,332,31.0,310,2165,300,1767,299,257,0.035,304.0,174.8,7.358,7.31,7.824,7.383,0.466,0.073,0.393,16.11,5.3
+30,TypeA,323,369,47,361,36.0,260,2038,248,1644,248,229,0.038,310.0,181.4,7.739,7.715,7.404,7.289,-0.335,-0.427,0.092,4.33,1.2
+8,TypeA,412,460,49,1076,158.0,610,1341,595,974,575,330,0.07,282.0,98.3,6.462,6.491,6.431,5.655,-0.031,-0.836,0.806,39.49,12.5
+13,TypeA,504,551,48,1077,196.0,524,1340,512,1021,489,280,0.08,264.9,102.2,6.102,6.092,5.882,4.75,-0.221,-1.342,1.121,53.83,18.4
+18,TypeA,587,642,56,1133,214.0,165,1117,156,796,152,126,0.055,159.8,81.0,4.075,4.085,4.214,4.243,0.139,0.158,-0.019,-1.04,-0.5

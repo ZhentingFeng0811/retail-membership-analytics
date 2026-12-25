@@ -1,0 +1,5 @@
+campaign_type,campaigns,exposures,unique_targeted_households,redeemed_exposures,repeat_redeemer_exposures,total_redemptions,exposure_redemption_rate_pct,repeat_share_of_redeemers_pct,redemptions_per_redeeming_exposure
+All types,30,7208,1584,889.0,541.0,2318.0,12.3,60.9,2.61
+TypeB,19,2655,1023,210.0,107.0,454.0,7.9,51.0,2.16
+TypeA,5,3979,1513,635.0,420.0,1791.0,16.0,66.1,2.82
+TypeC,6,574,397,44.0,14.0,73.0,7.7,31.8,1.66

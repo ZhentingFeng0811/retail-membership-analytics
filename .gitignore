@@ -1,0 +1,29 @@
+# Raw / derived data: obtain with scripts/download_data.py; never commit the raw panel.
+data/raw/
+data/processed/
+*.duckdb
+*.duckdb.wal
+
+# Local Python / plotting caches
+__pycache__/
+*.pyc
+.venv/
+.mplconfig/
+.pytest_cache/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Keep generated outputs (tables, figures, dashboard) tracked for GitHub preview.
+!outputs/
+!outputs/tables/
+!outputs/tables/*.csv
+!outputs/figures/
+!outputs/figures/*.png
+!outputs/*.json
+!dashboard/
+!dashboard/index.html

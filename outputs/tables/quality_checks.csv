@@ -1,0 +1,15 @@
+check_name,expected,actual,passed
+campaign_exposure_rows,7208,7208.0,True
+campaign_matching_duplicate_targets,0,0.0,True
+campaign_matching_null_did,0,0.0,True
+campaign_matching_zero_matched_typeA_campaigns,0,0.0,True
+distinct_households,2500,2500.0,True
+duplicate_household_basket_product_rows,0,0.0,True
+negative_sales_rows,0,0.0,True
+redemptions_outside_campaign_window,0,0.0,True
+redemptions_without_target_exposure,0,0.0,True
+rfm_households,2500,2500.0,True
+rfm_sales_reconciliation_cents,0,0.0,True
+rfm_unassigned_segments,0,0.0,True
+transactions_missing_product_dimension,0,0.0,True
+transactions_row_count,2595732,2595732.0,True

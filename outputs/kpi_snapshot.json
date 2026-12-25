@@ -1,0 +1,62 @@
+{
+  "households": 2500,
+  "net_sales": 8057463.079997022,
+  "matched_pairs": 1763,
+  "inference": [
+    {
+      "campaign": 8,
+      "did_daily": 0.8058,
+      "did_ci_low_daily": 0.1931,
+      "did_ci_high_daily": 1.418,
+      "incremental_spend_per_matched_target": 39.4855,
+      "ci_low_incremental": 9.4601,
+      "ci_high_incremental": 69.4833,
+      "bootstrap_reps": 5000,
+      "bootstrap_unit": "matched control household cluster"
+    },
+    {
+      "campaign": 13,
+      "did_daily": 1.1215,
+      "did_ci_low_daily": 0.55,
+      "did_ci_high_daily": 1.6978,
+      "incremental_spend_per_matched_target": 53.8307,
+      "ci_low_incremental": 26.4022,
+      "ci_high_incremental": 81.4959,
+      "bootstrap_reps": 5000,
+      "bootstrap_unit": "matched control household cluster"
+    },
+    {
+      "campaign": 18,
+      "did_daily": -0.0185,
+      "did_ci_low_daily": -0.7333,
+      "did_ci_high_daily": 0.7411,
+      "incremental_spend_per_matched_target": -1.0376,
+      "ci_low_incremental": -41.0624,
+      "ci_high_incremental": 41.4994,
+      "bootstrap_reps": 5000,
+      "bootstrap_unit": "matched control household cluster"
+    },
+    {
+      "campaign": 26,
+      "did_daily": 0.3928,
+      "did_ci_low_daily": -0.3535,
+      "did_ci_high_daily": 1.1264,
+      "incremental_spend_per_matched_target": 16.1054,
+      "ci_low_incremental": -14.495,
+      "ci_high_incremental": 46.1825,
+      "bootstrap_reps": 5000,
+      "bootstrap_unit": "matched control household cluster"
+    },
+    {
+      "campaign": 30,
+      "did_daily": 0.092,
+      "did_ci_low_daily": -0.6201,
+      "did_ci_high_daily": 0.7742,
+      "incremental_spend_per_matched_target": 4.3257,
+      "ci_low_incremental": -29.146,
+      "ci_high_incremental": 36.3861,
+      "bootstrap_reps": 5000,
+      "bootstrap_unit": "matched control household cluster"
+    }
+  ]
+}
