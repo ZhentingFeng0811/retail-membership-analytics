@@ -1,8 +1,8 @@
 # Retail Membership Behavior & CRM Operations
 
-**A SQL-first portfolio project turning household transaction data into member segmentation, promotion insight and campaign recommendations.**
+**An end-to-end SQL analytics case study turning household transaction data into member segmentation, promotion insight and campaign recommendations.**
 
-[中文版 README](README.zh-CN.md) · [Static business dashboard](dashboard/index.html) · [Resume bullets](docs/resume_bullets.md) · [Interview guide](docs/interview_guide.md)
+[中文版 README](README.zh-CN.md) · [Static business dashboard](dashboard/index.html) · [Business report (EN)](docs/business_report_en.md) · [Data dictionary](docs/data_dictionary.md)
 
 ![DuckDB](https://img.shields.io/badge/SQL-DuckDB-1F3A5F) ![Analysis](https://img.shields.io/badge/Analytics-RFM%20%7C%20Promotion%20%7C%20Matched%20DID-2A9D8F) ![Reproducible](https://img.shields.io/badge/Pipeline-reproducible-E9B44C)
 
@@ -151,10 +151,10 @@ retail-membership-analytics/
 │  ├─ download_data.py             # fetch + extract public dataset
 │  ├─ run_pipeline.py              # DuckDB SQL pipeline + quality gate
 │  └─ build_outputs.py             # bootstrap, CSV exports, figures, static dashboard
-├─ docs/                           # business reports, data dictionary, resume bullets, interview guide
+├─ docs/                           # business reports, data dictionary, metric definitions and limitations
 ├─ outputs/
 │  ├─ tables/                      # CSV exports of every marts table + quality checks
-│  ├─ figures/                     # five README-ready PNG charts
+│  ├─ figures/                     # five chart PNGs
 │  └─ kpi_snapshot.json
 ├─ dashboard/index.html            # self-contained static business dashboard
 ├─ data/raw/                       # gitignored raw CSVs
@@ -195,14 +195,12 @@ See [docs/data_dictionary.md](docs/data_dictionary.md) for table grains, column 
 
 ## Attribution and licence
 
-Dataset: **dunnhumby — The Complete Journey** (retail household panel), obtained via the public Kaggle mirror [`frtgnn/dunnhumby-the-complete-journey`](https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey) and also published via [dunnhumby Source Files](https://www.dunnhumby.com/source-files/). The raw data is not committed here; download and use it under the provider's terms. The original code and documentation in this repository are MIT-licensed (see `LICENSE`); the MIT licence does not cover the dataset. Customer identifiers in the dataset are pseudonymous household keys; no attempt was made to re-identify individuals. Findings are for a teaching/portfolio context and are not production business claims.
+Dataset: **dunnhumby — The Complete Journey** (retail household panel), obtained via the public Kaggle mirror [`frtgnn/dunnhumby-the-complete-journey`](https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey) and also published via [dunnhumby Source Files](https://www.dunnhumby.com/source-files/). The raw data is not committed here; download and use it under the provider's terms. The original code and documentation in this repository are MIT-licensed (see `LICENSE`); the MIT licence does not cover the dataset. Customer identifiers in the dataset are pseudonymous household keys; no attempt was made to re-identify individuals. Findings are from a non-commercial research and learning analysis and are not production business claims.
 
 ## Further reading in this repo
 
 - [Chinese README](README.zh-CN.md)
 - [Business report (English)](docs/business_report_en.md)
 - [业务分析报告（中文）](docs/business_report_zh.md)
-- [Resume bullets — EN / 中文](docs/resume_bullets.md)
-- [Interview guide & STAR story](docs/interview_guide.md)
 - [Data dictionary, metric definitions & limitations](docs/data_dictionary.md)
 - [Static dashboard](dashboard/index.html)

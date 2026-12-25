@@ -532,7 +532,7 @@ footer {{ padding:18px 6vw 28px; color:#66788A; font-size:12px; border-top:1px s
     <p><strong>Reproduce:</strong> <code>python scripts/run_pipeline.py</code> then <code>python scripts/build_outputs.py</code>. All analysis logic lives in version-controlled SQL files under <code>sql/</code>.</p>
   </div>
 </main>
-<footer>Portfolio project · Retail Membership Behavior &amp; CRM Operations · Built with DuckDB SQL, Python and matplotlib · Data attribution: dunnhumby Source Files, The Complete Journey.</footer>
+<footer>Retail Membership Behavior &amp; CRM Operations · End-to-end SQL analytics case study · Built with DuckDB SQL, Python and matplotlib · Data attribution: dunnhumby Source Files, The Complete Journey.</footer>
 </body>
 </html>"""
     (DASHBOARD_DIR / "index.html").write_text(html, encoding="utf-8")

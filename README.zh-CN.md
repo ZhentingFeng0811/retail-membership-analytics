@@ -1,8 +1,8 @@
 # 零售会员行为洞察与精细化运营
 
-**一个以 SQL 为核心的作品集项目：把家庭级交易流水转化为会员分层、促销洞察和可执行的运营动作。**
+**一个以 SQL 为核心的端到端分析案例：把家庭级交易流水转化为会员分层、促销洞察和可执行的运营动作。**
 
-[English README](README.md) · [静态业务看板](dashboard/index.html) · [中英文简历描述](docs/resume_bullets.md) · [面试讲解指南](docs/interview_guide.md) · [业务分析报告](docs/business_report_zh.md)
+[English README](README.md) · [静态业务看板](dashboard/index.html) · [业务分析报告](docs/business_report_zh.md) · [数据字典](docs/data_dictionary.md)
 
 ## 一句话概括
 
@@ -118,7 +118,7 @@ raw CSVs → staging（清洗/命名）→ intermediate（交易丰富、购物�
 
 - `sql/`：全部业务口径与建模逻辑，纯 SQL 文件按编号顺序执行。
 - `scripts/`：下载数据、重建仓库（`run_pipeline.py`）、bootstrap/导出/画图/看板（`build_outputs.py`）。
-- `docs/`：业务报告、数据字典、中英文简历 bullet、面试指南。
+- `docs/`：业务报告、数据字典、指标口径与局限说明。
 - `outputs/`：14 张 marts 表（外加 bootstrap 推断表）的 CSV 导出、5 张 PNG 和 `kpi_snapshot.json`。
 - `dashboard/index.html`：离线自包含静态业务看板，直接浏览器打开即可，图片已内嵌。
 - `data/raw/`、`data/processed/`：原始数据和 DuckDB 文件，已 `.gitignore`，不上传 GitHub。
@@ -148,13 +148,11 @@ python scripts/build_outputs.py   # bootstrap 推断、导出 CSV、生成图与
 
 ## 数据来源与许可
 
-数据为 **dunnhumby — The Complete Journey** 公开教学数据集，经 Kaggle 镜像 [`frtgnn/dunnhumby-the-complete-journey`](https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey) 获取，官方入口见 [dunnhumby Source Files](https://www.dunnhumby.com/source-files/)（搜索 “The Complete Journey”）。原始数据不提交 GitHub，请按数据提供方条款下载使用。本项目原创代码与文档采用 MIT 许可（见 `LICENSE`），该许可不覆盖数据集。家庭编号为伪匿名 ID，未尝试重新识别个人；结论仅用于作品集/教学展示。
+数据为 **dunnhumby — The Complete Journey** 公开教学数据集，经 Kaggle 镜像 [`frtgnn/dunnhumby-the-complete-journey`](https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey) 获取，官方入口见 [dunnhumby Source Files](https://www.dunnhumby.com/source-files/)（搜索 “The Complete Journey”）。原始数据不提交 GitHub，请按数据提供方条款下载使用。本项目原创代码与文档采用 MIT 许可（见 `LICENSE`），该许可不覆盖数据集。家庭编号为伪匿名 ID，未尝试重新识别个人；结论来自非商业研究与学习分析，不构成生产业务结论。
 
 ## 更多文档
 
 - [Business report (English)](docs/business_report_en.md)
 - [业务分析报告（中文）](docs/business_report_zh.md)
-- [Resume bullets — EN / 中文](docs/resume_bullets.md)
-- [Interview guide & STAR story](docs/interview_guide.md)
 - [Data dictionary & metric definitions](docs/data_dictionary.md)
 - [Static dashboard](dashboard/index.html)

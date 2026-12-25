@@ -78,7 +78,7 @@ Estimated incremental net sales per matched target over the campaign window:
 
 ## 4. Limitations
 
-Revenue not profit; no margin/cost data. Mature recruited panel with minimal later inflow; no reliable acquisition/retention generalisation. Promo definition includes all discounts. Demographics partial (801/2,500). Campaign assignment observational; matched DID may retain unmeasured confounding; multiple campaigns examined without multiplicity adjustment. Campaign labels TypeA/B/C not semantically documented in the data. Results are portfolio-grade exploratory analytics, not causal proof.
+Revenue not profit; no margin/cost data. Mature recruited panel with minimal later inflow; no reliable acquisition/retention generalisation. Promo definition includes all discounts. Demographics partial (801/2,500). Campaign assignment observational; matched DID may retain unmeasured confounding; multiple campaigns examined without multiplicity adjustment. Campaign labels TypeA/B/C not semantically documented in the data. Results are exploratory analytics, not causal proof or production conclusions.
 
 ## 5. How to reproduce
 
